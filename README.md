@@ -2,6 +2,10 @@
 
 # Laravel Go Created By
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-created-by?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-created-by/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-created-by/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-created-by/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-created-by?style=flat-square)](LICENSE.md)
+
 Track which user created, updated, deleted or restored a model in [Laravel for Go](https://go.laravel.com): model hooks stamp `created_by` / `updated_by` / `deleted_by` / `restored_by` from the context's user.
 
 Go port of [jeffersongoncalves/laravel-created-by](https://github.com/jeffersongoncalves/laravel-created-by). There is no middleware or package to register: the actor is `auth.ID(ctx)`, which is the logged-in user during a request and the user attached with `auth.WithUser` in jobs, commands, scheduled tasks and tests.
