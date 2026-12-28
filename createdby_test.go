@@ -3,6 +3,7 @@ package createdby_test
 import (
 	"context"
 	"fmt"
+	"strconv"
 	"testing"
 
 	laravel "go.laravel.com"
@@ -20,6 +21,10 @@ import (
 )
 
 type User struct{ ID int64 }
+
+func (u User) AuthIdentifier() string    { return strconv.FormatInt(u.ID, 10) }
+func (u User) AuthPassword() string      { return "" }
+func (u User) AuthRememberToken() string { return "" }
 
 type Post struct {
 	ID        int64
